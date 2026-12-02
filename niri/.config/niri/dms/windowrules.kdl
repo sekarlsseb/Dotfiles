@@ -19,6 +19,13 @@ window-rule {
     open-floating false
 }
 
+// @id=wr_1795632226715789572 @name=com.microsoft.VSCode
+window-rule {
+    match app-id="^com.microsoft.VSCode$"
+    open-maximized true
+    open-focused true
+}
+
 // @id=dms-window-opaque @name=DMS Window Opaque
 window-rule {
     match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"

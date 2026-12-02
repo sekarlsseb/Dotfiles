@@ -275,16 +275,16 @@
       "config": {
         "displayPreferences": [
           {
-            "name": "eDP-1",
-            "model": "0x1521"
+            "name": "DVI-I-2",
+            "model": "PHL24E1N5300"
           }
         ],
         "feeds": [
           {
-            "name": "Arch Linux",
-            "url": "https://archlinux.org/feeds/news",
+            "name": "Arch Linux News",
+            "url": "https://archlinux.org/feeds/news/",
             "enabled": true,
-            "addedAt": 1794639352674,
+            "addedAt": 1796233082933,
             "intervalMinutes": 0
           }
         ],

@@ -120,7 +120,7 @@ binds {
     Mod+Shift+P { power-off-monitors; }
     Ctrl+Print { screenshot-screen; }
     Ctrl+XF86Launch1 { screenshot-screen; }
-    XF86Launch1 { screenshot; }
+    Mod+Shift+S { screenshot; }
     Mod+Shift+E { quit; }
     Mod+B hotkey-overlay-title="Open Brave browser" { spawn "brave"; }
     Mod+N hotkey-overlay-title="NotepadQQ" { spawn "notepadqq"; }

@@ -3,7 +3,7 @@ Description=Trigger nightly shutdown at 3:00 AM
 
 [Timer]
 OnCalendar=*-*-* 02:00:00
-Persistent=true
+Persistent=fasle
 
 [Install]
 WantedBy=timers.target
